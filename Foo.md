@@ -3,7 +3,7 @@
 - [x] NamedGroup関連
 - [x] ImojudgeLoader関連
 - [ ] 提出ファイルをWebブラウザから見られるようにするやつ
-- [ ] ユーザー登録
+- [x] ユーザー登録
 - [ ] SummaryFormatter
 - [ ] JudgeStatisticsCollector
 - [ ] SubmissionExporter
